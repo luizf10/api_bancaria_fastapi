@@ -1,0 +1,24 @@
+# Ambientes virtuais (vão ocupar muito espaço no GitHub e não devem ser subidos)
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# Arquivo de segredos (CRÍTICO: nunca suba sua SECRET_KEY)
+.env
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Configurações do VS Code
+.vscode/
+
+# Pasta de build e cache do Poetry
+.poetry/
+dist/
